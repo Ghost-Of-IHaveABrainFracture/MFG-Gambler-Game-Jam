@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3prubd1mp2d6"
-path="res://.godot/imported/idle.png-2bb6bd08d29b8539c78032eab47da2bf.ctex"
+uid="uid://ccvxgyfquo10q"
+path="res://.godot/imported/Slime-dash-animation-Sheet.png-1530141bd714e72d2fc21c598d9b64a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/idle.png"
-dest_files=["res://.godot/imported/idle.png-2bb6bd08d29b8539c78032eab47da2bf.ctex"]
+source_file="res://sprites/Slime-dash-animation-Sheet.png"
+dest_files=["res://.godot/imported/Slime-dash-animation-Sheet.png-1530141bd714e72d2fc21c598d9b64a0.ctex"]
 
 [params]
 

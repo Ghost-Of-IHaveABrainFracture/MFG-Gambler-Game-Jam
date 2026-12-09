@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ioeeqia7j16f"
-path="res://.godot/imported/32 bit.png-00506bdcb4e7b65f7f5d917a59928155.ctex"
+uid="uid://b16ukah5jbiej"
+path="res://.godot/imported/Slime-walk-animation-Sheet.png-5f214474224e704ae641893b8d56a8a7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/32 bit.png"
-dest_files=["res://.godot/imported/32 bit.png-00506bdcb4e7b65f7f5d917a59928155.ctex"]
+source_file="res://sprites/Slime-walk-animation-Sheet.png"
+dest_files=["res://.godot/imported/Slime-walk-animation-Sheet.png-5f214474224e704ae641893b8d56a8a7.ctex"]
 
 [params]
 
