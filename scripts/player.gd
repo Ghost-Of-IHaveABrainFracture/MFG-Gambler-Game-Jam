@@ -3,7 +3,8 @@ extends CharacterBody2D
 
 const SPEED = 125.0
 const JUMP_VELOCITY = -350.0
-const DASH_Velo = 350
+const DASH_Velo = 300
+
 
 var dashing = false
 var CDash= true
@@ -16,11 +17,8 @@ var CDash= true
 
 func _physics_process(delta: float) -> void: #this is movement and animation code
 	#bloop bleep add animations
-	if velocity.x>0 or velocity.x<0:
+	if (velocity.x>1 or velocity.x<10):
 		animated_sprite_2d.animation = "Run"
-	else:
-		animated_sprite_2d.animation = "Idle"
-	
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
@@ -40,6 +38,7 @@ func _physics_process(delta: float) -> void: #this is movement and animation cod
 	if direction:
 			if dashing:
 				velocity.x = direction * DASH_Velo
+				animated_sprite_2d.animation = "Dash"
 			else:
 				velocity.x = direction * SPEED
 	else:
@@ -49,7 +48,7 @@ func _physics_process(delta: float) -> void: #this is movement and animation cod
 	
 
 	# code below is to flip axis when moving
-	if direction == 1.0:
+	if direction == 1:
 		animated_sprite_2d.flip_h = false
 	elif direction ==-1:
 		animated_sprite_2d.flip_h = true
