@@ -84,11 +84,12 @@ shape = SubResource("RectangleShape2D_qhqgy")
 
 [node name="Dash time" type="Timer" parent="." unique_id=2068537820]
 process_callback = 0
-wait_time = 0.4
+wait_time = 0.12
 one_shot = true
 
 [node name="Dash Cooldown" type="Timer" parent="." unique_id=342862267]
 process_callback = 0
+wait_time = 2.0
 
 [connection signal="timeout" from="Dash time" to="." method="_on_dash_time_timeout"]
 [connection signal="timeout" from="Dash Cooldown" to="." method="_on_dash_cooldown_timeout"]
