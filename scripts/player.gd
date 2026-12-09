@@ -33,6 +33,9 @@ func _physics_process(delta: float) -> void: #this is movement and animation cod
 		elif jumps==1:
 			velocity.y = (.85)*JUMP_VELOCITY
 		jumps -=1
+		if is_on_wall():
+			pass
+			
 
 
 	if Input.is_action_just_pressed("Dash") and CDash == true:
@@ -56,8 +59,6 @@ func _physics_process(delta: float) -> void: #this is movement and animation cod
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
-	
-		
 	move_and_slide()
 	
 
@@ -66,6 +67,8 @@ func _physics_process(delta: float) -> void: #this is movement and animation cod
 		animated_sprite_2d.flip_h = false
 	elif direction ==-1:
 		animated_sprite_2d.flip_h = true
+		
+	#dash cooldowns n stuff
 func _on_dash_time_timeout() -> void:
 	dashing=false
 	CDash=false
