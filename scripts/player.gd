@@ -40,18 +40,24 @@ func _physics_process(delta: float) -> void: #this is movement and animation cod
 		$"Dash time".start()
 		$"Dash Cooldown".start()
 		
+	var dir:Vector2 =Vector2(
+			Input.get_axis("ui_left","ui_right"), Input.get_axis("ui_up","ui_down")
+		).normalized()	
+		
 	var direction := Input.get_axis("ui_left", "ui_right")
 	if direction:
 			if dashing:
-				velocity.x = direction * DASH_Velo
+				velocity = dir * DASH_Velo
 				animated_sprite_2d.animation = "Dash"
 				if is_on_floor():
-					velocity.x = direction*(.8)*DASH_Velo
+					velocity.x = direction*DASH_Velo
 			else:
 				velocity.x = direction * SPEED
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
+	
+		
 	move_and_slide()
 	
 
