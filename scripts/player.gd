@@ -4,7 +4,7 @@ extends CharacterBody2D
 const SPEED = 125.0
 const JUMP_VELOCITY = -300.0
 const DASH_Velo = 350
-
+const pushoff = 500
 
 var dashing = false
 var CDash= true
@@ -18,26 +18,35 @@ var jumps = 2
 
 func _physics_process(delta: float) -> void: #this is movement and animation code
 	#bloop bleep add animations
-	if (velocity.x>1 or velocity.x<10):
+	if (velocity.x>0 or velocity.x<0) and velocity.y == 0:
 		animated_sprite_2d.animation = "Run"
+	elif Input.is_action_just_released("ui_up") and dashing==false:
+			animated_sprite_2d.animation = "jump"
+			print("jump")
+	elif velocity.y>0 and dashing==false:
+			animated_sprite_2d.animation = "falling" 
+	else:
+			animated_sprite_2d.animation = "Idle"
+
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 
 	# Handle jump.
 	if Input.is_action_just_pressed("ui_up"): 
-		if is_on_floor():
+		if is_on_floor() or is_on_wall_only():
 			jumps=2
 		if jumps==2:
 			velocity.y = JUMP_VELOCITY
 		elif jumps==1:
 			velocity.y = (.85)*JUMP_VELOCITY
 		jumps -=1
-		if is_on_wall():
-			pass
-			
-
-
+		if is_on_wall() and Input.is_action_pressed("ui_right"):
+			velocity.y= .9*JUMP_VELOCITY
+			print ("right")
+		if is_on_wall() and Input.is_action_pressed("ui_left"):
+			velocity.y= .9*JUMP_VELOCITY
+		
 	if Input.is_action_just_pressed("Dash") and CDash == true:
 		dashing= true
 		$"Dash time".start()
