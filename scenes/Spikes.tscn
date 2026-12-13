@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bq11wd6ixgtj6"]
+
+[ext_resource type="PackedScene" uid="uid://c8ig3gse3b0p6" path="res://scenes/kill.tscn" id="1_mmke3"]
+[ext_resource type="Texture2D" uid="uid://825nywvg5f82" path="res://sprites/Tileset.png" id="2_y722w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_banur"]
+size = Vector2(16, 6)
+
+[node name="Sprite2D" type="Sprite2D" unique_id=596102943]
+
+[node name="kill" parent="." unique_id=2011111161 instance=ExtResource("1_mmke3")]
+position = Vector2(22, -63)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="kill" unique_id=1304196010]
+shape = SubResource("RectangleShape2D_banur")
+
+[node name="Tileset" type="Sprite2D" parent="." unique_id=1589842202]
+position = Vector2(22, -63)
+texture = ExtResource("2_y722w")
+region_enabled = true
+region_rect = Rect2(239.82686, 249.20442, 16.234177, 6.795578)
