@@ -44,7 +44,7 @@ distance = 14.0
 script = ExtResource("1_lbhrr")
 
 [node name="Bg" type="Sprite2D" parent="." unique_id=1630567463]
-position = Vector2(-95, -75)
+position = Vector2(-72, -57)
 texture = ExtResource("2_u5sy4")
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1097201285]
