@@ -339,3 +339,25 @@ position = Vector2(897, -141)
 
 [node name="Node2D9" parent="." unique_id=853971191 instance=ExtResource("5_8l0e1")]
 position = Vector2(807, -84)
+
+[node name="Label4" type="Label" parent="." unique_id=612844779]
+offset_left = 451.0
+offset_top = 185.0
+offset_right = 483.0
+offset_bottom = 237.0
+theme_override_font_sizes/font_size = 35
+text = "↑"
+
+[node name="Label" type="Label" parent="." unique_id=826459523]
+offset_left = 3.0
+offset_top = -80.0
+offset_right = 151.0
+offset_bottom = -57.0
+text = "Take a leap of faith"
+
+[node name="Label2" type="Label" parent="." unique_id=964447790]
+offset_left = 310.0
+offset_top = 208.0
+offset_right = 457.0
+offset_bottom = 231.0
+text = "Now climb back up"
