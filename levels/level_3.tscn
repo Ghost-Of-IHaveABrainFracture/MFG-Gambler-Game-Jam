@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cwl1xn1cn7pde" path="res://scenes/Acid.tscn" id="4_bmgug"]
 [ext_resource type="PackedScene" uid="uid://dcstb62al30u0" path="res://scenes/Drone.tscn" id="5_8l0e1"]
 [ext_resource type="PackedScene" uid="uid://d01dfeaay20wy" path="res://scenes/enemy.tscn" id="6_lfnxh"]
+[ext_resource type="Script" uid="uid://cn1q55b57m7ey" path="res://scripts/next3.gd" id="7_lfnxh"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8l0e1"]
 texture = ExtResource("1_gew73")
@@ -247,6 +248,9 @@ sources/0 = SubResource("TileSetAtlasSource_ofchu")
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_lsnkt"]
 distance = 14.0
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8l0e1"]
+size = Vector2(65.5, 77)
+
 [node name="Level 3" type="Node2D" unique_id=546546376]
 
 [node name="background" type="TileMap" parent="." unique_id=495923224]
@@ -330,3 +334,42 @@ position = Vector2(511, 69)
 
 [node name="Sprite2D8" parent="." unique_id=1452121468 instance=ExtResource("4_bmgug")]
 position = Vector2(272, 277)
+
+[node name="enemy3" parent="." unique_id=130368460 instance=ExtResource("6_lfnxh")]
+position = Vector2(967, -80)
+
+[node name="Node2D8" parent="." unique_id=1456325815 instance=ExtResource("5_8l0e1")]
+position = Vector2(897, -141)
+
+[node name="Node2D9" parent="." unique_id=853971191 instance=ExtResource("5_8l0e1")]
+position = Vector2(807, -84)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=683222219]
+position = Vector2(451, 185)
+script = ExtResource("7_lfnxh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=85221122]
+position = Vector2(575, -285)
+shape = SubResource("RectangleShape2D_8l0e1")
+
+[node name="Label4" type="Label" parent="." unique_id=612844779]
+offset_left = 451.0
+offset_top = 185.0
+offset_right = 483.0
+offset_bottom = 237.0
+theme_override_font_sizes/font_size = 35
+text = "↑"
+
+[node name="Label" type="Label" parent="." unique_id=826459523]
+offset_left = 3.0
+offset_top = -80.0
+offset_right = 151.0
+offset_bottom = -57.0
+text = "Take a leap of faith"
+
+[node name="Label2" type="Label" parent="." unique_id=964447790]
+offset_left = 310.0
+offset_top = 208.0
+offset_right = 457.0
+offset_bottom = 231.0
+text = "Now climb back up"
