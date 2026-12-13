@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ulrnexwhhqyk"]
 
 [ext_resource type="Texture2D" uid="uid://dsp0mm6p2rx1s" path="res://sprites/bg.png" id="1_gew73"]
+[ext_resource type="Script" uid="uid://dujnyj3nipeyo" path="res://levels/level_3.gd" id="1_ofchu"]
 [ext_resource type="Texture2D" uid="uid://825nywvg5f82" path="res://sprites/Tileset.png" id="2_bmgug"]
 [ext_resource type="PackedScene" uid="uid://blhb4dlokmu0w" path="res://scenes/player.tscn" id="3_20opy"]
 [ext_resource type="PackedScene" uid="uid://cwl1xn1cn7pde" path="res://scenes/Acid.tscn" id="4_bmgug"]
@@ -252,6 +253,7 @@ distance = 14.0
 size = Vector2(65.5, 77)
 
 [node name="Level 3" type="Node2D" unique_id=546546376]
+script = ExtResource("1_ofchu")
 
 [node name="background" type="TileMap" parent="." unique_id=495923224]
 position = Vector2(4, 50)
@@ -271,9 +273,10 @@ layer_1/name = "level"
 layer_2/name = "Mid"
 
 [node name="player" parent="." unique_id=1766570978 instance=ExtResource("3_20opy")]
-position = Vector2(-88, -8)
+position = Vector2(-76, -11)
 
 [node name="Camera2D" type="Camera2D" parent="player" unique_id=358631681]
+position = Vector2(-1, 2)
 offset = Vector2(0, -30)
 zoom = Vector2(2, 2)
 limit_enabled = false
@@ -286,9 +289,6 @@ position = Vector2(4, 50)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1636202942]
 position = Vector2(-1, 15)
 shape = SubResource("WorldBoundaryShape2D_lsnkt")
-
-[node name="Sprite2D2" parent="." unique_id=1244378070 instance=ExtResource("4_bmgug")]
-position = Vector2(-39, 5)
 
 [node name="Node2D" parent="." unique_id=616350860 instance=ExtResource("5_8l0e1")]
 position = Vector2(125, 37)
@@ -346,6 +346,8 @@ position = Vector2(807, -84)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=683222219]
 position = Vector2(451, 185)
+collision_layer = 3
+collision_mask = 3
 script = ExtResource("7_lfnxh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=85221122]
@@ -373,3 +375,5 @@ offset_top = 208.0
 offset_right = 457.0
 offset_bottom = 231.0
 text = "Now climb back up"
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

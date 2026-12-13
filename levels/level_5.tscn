@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dsp0mm6p2rx1s" path="res://sprites/bg.png" id="1_dhnqt"]
 [ext_resource type="Script" uid="uid://cf2u1kk5qef" path="res://levels/area_2d_4.gd" id="1_g5mgy"]
+[ext_resource type="Script" uid="uid://df1itacwuyw6f" path="res://levels/level_5.gd" id="1_v5ho1"]
 [ext_resource type="Texture2D" uid="uid://825nywvg5f82" path="res://sprites/Tileset.png" id="2_r02ll"]
 [ext_resource type="Script" uid="uid://bwjjrgfpjv2br" path="res://levels/area_2d.gd" id="3_1y5xd"]
 [ext_resource type="PackedScene" uid="uid://doknwmk10f8jx" path="res://scenes/l_5_char.tscn" id="3_r02ll"]
@@ -235,6 +236,7 @@ sources/0 = SubResource("TileSetAtlasSource_ofchu")
 distance = 14.0
 
 [node name="Level 5" type="Node2D" unique_id=1292658515]
+script = ExtResource("1_v5ho1")
 
 [node name="Area2D4" type="Area2D" parent="." unique_id=2020925538]
 position = Vector2(4, 50)
@@ -243,8 +245,10 @@ collision_mask = 3
 script = ExtResource("1_g5mgy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D4" unique_id=243907256]
+z_index = 4
 position = Vector2(-15896, -931)
 shape = SubResource("RectangleShape2D_b2mad")
+debug_color = Color(0.8060619, 0.36057147, 0.5471522, 0.41960785)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1856920245]
 position = Vector2(4, 50)
@@ -281,12 +285,15 @@ theme_override_font_sizes/font_size = 32
 text = "Almost there"
 
 [node name="l5 char" parent="." unique_id=175546042 instance=ExtResource("3_r02ll")]
-position = Vector2(-146, -12)
+position = Vector2(-133, -21)
 
 [node name="Camera2D" type="Camera2D" parent="l5 char" unique_id=1258893166]
-position = Vector2(-17, 0)
+position = Vector2(-1, 1)
 zoom = Vector2(4, 4)
-limit_bottom = 100
+limit_left = -10017524
+limit_top = -9998203
+limit_right = 9982476
+limit_bottom = 2452
 position_smoothing_enabled = true
 script = ExtResource("4_26h77")
 decay = 0.3
@@ -737,6 +744,7 @@ script = ExtResource("3_1y5xd")
 position = Vector2(-10751, -918)
 shape = SubResource("RectangleShape2D_banur")
 
+[connection signal="body_entered" from="Area2D4" to="." method="_on_area_2d_4_body_entered"]
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
 [connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
 [connection signal="body_entered" from="Area2D2" to="Area2D2" method="_on_body_entered"]

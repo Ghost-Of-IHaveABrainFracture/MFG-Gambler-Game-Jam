@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://b66kxbx3xa48"]
 
+[ext_resource type="Script" uid="uid://b17vds764a184" path="res://levels/level_4.gd" id="1_dmnu2"]
 [ext_resource type="Texture2D" uid="uid://dsp0mm6p2rx1s" path="res://sprites/bg.png" id="1_s4mq8"]
 [ext_resource type="Texture2D" uid="uid://825nywvg5f82" path="res://sprites/Tileset.png" id="2_t0qhu"]
 [ext_resource type="PackedScene" uid="uid://blhb4dlokmu0w" path="res://scenes/player.tscn" id="3_t6q73"]
@@ -252,6 +253,7 @@ distance = 14.0
 size = Vector2(65.5, 77)
 
 [node name="Level 4" type="Node2D" unique_id=1562597207]
+script = ExtResource("1_dmnu2")
 
 [node name="background" type="TileMap" parent="." unique_id=1875177977]
 position = Vector2(8, 100)
@@ -271,11 +273,15 @@ layer_1/name = "level"
 layer_2/name = "Mid"
 
 [node name="player" parent="." unique_id=1766570978 instance=ExtResource("3_t6q73")]
-position = Vector2(-101, 3)
+position = Vector2(-41, 9)
 
 [node name="Camera2D" type="Camera2D" parent="player" unique_id=1209564025]
+position = Vector2(0, -1)
 zoom = Vector2(3.5, 3.5)
-limit_bottom = 100
+limit_left = -9999695
+limit_top = -9999706
+limit_right = 10000305
+limit_bottom = 394
 position_smoothing_enabled = true
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2095349997]
@@ -470,8 +476,13 @@ position = Vector2(1328, -356)
 position = Vector2(1250, -283)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=260261930]
+position = Vector2(-102, 4)
+collision_layer = 3
+collision_mask = 3
 script = ExtResource("7_0fd8o")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1705060469]
-position = Vector2(1835, -470)
+position = Vector2(1921, -471)
 shape = SubResource("RectangleShape2D_hokjj")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
