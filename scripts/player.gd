@@ -72,9 +72,9 @@ func _physics_process(delta: float) -> void: #this is movement and animation cod
 				velocity = dir * DASH_Velo*multi
 				animated_sprite_2d.animation = "Dash"
 				if is_on_floor():
-					velocity.x = direction*DASH_Velo*multi
+					velocity.x = direction*DASH_Velo*multi*1.2
 			else:
-				velocity.x = direction *SPEED*times
+				velocity.x = direction *SPEED*times*1.2
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
@@ -114,7 +114,7 @@ func multii():
 
 
 func _on_speedup_timeout() -> void:
-	times +=.5
+	times +=.2
 	print("works")
 
 

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://7b84qfp4y6su" path="res://scripts/game.gd" id="1_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://blhb4dlokmu0w" path="res://scenes/player.tscn" id="1_uwrxv"]
 [ext_resource type="Texture2D" uid="uid://825nywvg5f82" path="res://sprites/Tileset.png" id="1_yqjtg"]
+[ext_resource type="Texture2D" uid="uid://dsp0mm6p2rx1s" path="res://sprites/bg.png" id="2_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://d01dfeaay20wy" path="res://scenes/enemy.tscn" id="3_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://dcstb62al30u0" path="res://scenes/Drone.tscn" id="5_iywne"]
 [ext_resource type="PackedScene" uid="uid://ls0eo3qegqts" path="res://ui/fade.tscn" id="7_u5sy4"]
@@ -41,6 +42,10 @@ distance = 14.0
 
 [node name="Game" type="Node2D" unique_id=698893517]
 script = ExtResource("1_lbhrr")
+
+[node name="Bg" type="Sprite2D" parent="." unique_id=1630567463]
+position = Vector2(-72, -57)
+texture = ExtResource("2_u5sy4")
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1097201285]
 position = Vector2(4, 50)
