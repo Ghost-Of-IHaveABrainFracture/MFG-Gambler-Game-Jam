@@ -286,9 +286,9 @@ modulate = Color(0.04350038, 0.022317225, 0.04136189, 1)
 light_mask = 3
 visibility_layer = 3
 z_index = 10
-offset_left = -290.0
-offset_top = -109.0
-offset_right = 161.0
+offset_left = -759.0
+offset_top = -617.0
+offset_right = 725.0
 offset_bottom = 123.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -528,4 +528,12 @@ offset_bottom = -327.0
 text = "Try wall climbing behind the starting cage"
 autowrap_mode = 3
 
+[node name="Label" type="Label" parent="." unique_id=1553283025]
+offset_left = -65.0
+offset_top = -193.0
+offset_right = -15.0
+offset_bottom = -163.0
+text = "<-"
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
