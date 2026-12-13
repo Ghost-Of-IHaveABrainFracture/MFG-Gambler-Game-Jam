@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://bmw4uerwjjxoi"]
+
+[ext_resource type="Script" uid="uid://ckn21oiu075nu" path="res://scripts/scene_1_(text).gd" id="1_ppgwt"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f3imj"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6q3fk"]
+bg_color = Color(0.09923192, 0.0992317, 0.09923177, 1)
+
+[sub_resource type="Animation" id="Animation_3ots7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label2:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Label:theme_override_colors/font_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Button:theme_override_colors/font_color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_aiiql"]
+resource_name = "Text"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label2:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1.9666667, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Label:theme_override_colors/font_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.26666668, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Button:theme_override_colors/font_color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(3, 3.9666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_y3nnj"]
+_data = {
+&"RESET": SubResource("Animation_3ots7"),
+&"Text": SubResource("Animation_aiiql")
+}
+
+[node name="game scene 1 (text)" type="ColorRect" unique_id=1392783173]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+script = ExtResource("1_ppgwt")
+
+[node name="Label2" type="Label" parent="." unique_id=373864969]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -558.0
+offset_top = -108.0
+offset_right = 546.0
+offset_bottom = 45.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 0)
+text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vel enim ipsum. Duis in tempor velit, id blandit massa. Phasellus urna ante, ultrices eget erat at, tristique tristique felis. Cras efficitur felis lorem, quis consectetur mi varius hendrerit. Sed at est blandit, congue velit quis, semper nulla. Donec sagittis malesuada vestibulum. Maecenas porttitor ut erat quis blandit. Mauris posuere enim non aliquet dapibus. Sed vestibulum mauris sed sem molestie, ut sollicitudin sapien fringilla. Nunc ligula augue, tristique luctus quam ac, mattis tristique erat. Duis placerat dolor et ligula vestibulum sollicitudin. Nunc tortor metus, mollis nec diam eget, rhoncus dictum dui. Phasellus dignissim ut justo sit amet tincidunt. Nunc eleifend aliquet diam, sit amet pellentesque neque tincidunt quis."
+autowrap_mode = 2
+
+[node name="Label" type="Label" parent="." unique_id=771925599]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 43.0
+offset_right = 1122.0
+offset_bottom = 110.0
+theme_override_colors/font_color = Color(1, 1, 1, 0)
+text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vel enim ipsum. Duis in tempor velit, id blandit massa. Phasellus urna ante, ultrices eget erat at, tristique tristique felis. Cras efficitur felis lorem, quis consectetur mi varius hendrerit. Sed at est blandit, congue velit quis, semper nulla. Donec sagittis malesuada vestibulum. Maecenas porttitor ut erat quis blandit. Mauris posuere enim non aliquet dapibus. Sed vestibulum mauris sed sem molestie, ut sollicitudin sapien fringilla. Nunc ligula augue, tristique luctus quam ac, mattis tristique erat. Duis placerat dolor et ligula vestibulum sollicitudin. Nunc tortor metus, mollis nec diam eget, rhoncus dictum dui. Phasellus dignissim ut justo sit amet tincidunt. Nunc eleifend aliquet diam, sit amet pellentesque neque tincidunt quis."
+autowrap_mode = 2
+
+[node name="Button" type="Button" parent="." unique_id=1118448346]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.497
+anchor_top = 0.88400006
+anchor_right = 0.497
+anchor_bottom = 0.88400006
+offset_left = -572.544
+offset_top = -152.83203
+offset_right = 579.456
+offset_bottom = 76.16797
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 0)
+theme_override_styles/normal = SubResource("StyleBoxFlat_f3imj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6q3fk")
+text = "Press here to continue"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1891803141]
+libraries/ = SubResource("AnimationLibrary_y3nnj")
+autoplay = &"Text"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

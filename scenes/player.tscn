@@ -270,5 +270,11 @@ one_shot = true
 process_callback = 0
 wait_time = 2.0
 
+[node name="speed-up" type="Timer" parent="." unique_id=748201447]
+process_callback = 0
+wait_time = 30.0
+autostart = true
+
 [connection signal="timeout" from="Dash time" to="." method="_on_dash_time_timeout"]
 [connection signal="timeout" from="Dash Cooldown" to="." method="_on_dash_cooldown_timeout"]
+[connection signal="timeout" from="speed-up" to="." method="_on_speedup_timeout"]

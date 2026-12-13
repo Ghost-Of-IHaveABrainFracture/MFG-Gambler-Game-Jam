@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://825nywvg5f82" path="res://sprites/Tileset.png" id="1_yqjtg"]
 [ext_resource type="PackedScene" uid="uid://d01dfeaay20wy" path="res://scenes/enemy.tscn" id="3_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://dcstb62al30u0" path="res://scenes/Drone.tscn" id="5_iywne"]
+[ext_resource type="Texture2D" uid="uid://ddef4e0k577k6" path="res://sprites/white tiles.jpg" id="6_p57ef"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lnu2h"]
 texture = ExtResource("1_yqjtg")
@@ -40,6 +41,11 @@ distance = 14.0
 
 [node name="Game" type="Node2D" unique_id=698893517]
 script = ExtResource("1_lbhrr")
+
+[node name="WhiteTiles" type="Sprite2D" parent="." unique_id=1990923111]
+position = Vector2(-32.499996, -10.75)
+scale = Vector2(0.66481483, 0.7541667)
+texture = ExtResource("6_p57ef")
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1097201285]
 position = Vector2(4, 50)

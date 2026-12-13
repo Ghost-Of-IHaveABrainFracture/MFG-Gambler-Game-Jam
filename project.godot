@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Jame Jam Game"
-run/main_scene="uid://dqr010vrw6y6d"
+run/main_scene="uid://bn588fd4q3ydn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://sprites/icon.svg"
 
