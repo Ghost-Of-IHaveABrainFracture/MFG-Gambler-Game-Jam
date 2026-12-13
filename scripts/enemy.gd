@@ -34,6 +34,7 @@ func _on_bounce_body_entered(body: Node2D) -> void:
 	if hp==1:
 		ani.self_modulate= Color(1,.6,.6)
 	elif hp==0:
+		body.multii()
 		queue_free()
 	
 		

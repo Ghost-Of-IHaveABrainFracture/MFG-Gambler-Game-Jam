@@ -19,7 +19,8 @@ func _on_drone_bounce_body_entered(body: Node2D) -> void:
 		ani.self_modulate=Color(.6,.6,.6)
 		$falling.start()
 		death=true
-		
+		body.multii()
 
 func _on_falling_timeout() -> void:
 	queue_free()
+	

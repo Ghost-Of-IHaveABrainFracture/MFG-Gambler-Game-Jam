@@ -10,7 +10,7 @@ const bounce =-400
 var dashing = false
 var CDash= true
 var jumps = 2
-
+var multi =1
 
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 
@@ -60,10 +60,10 @@ func _physics_process(delta: float) -> void: #this is movement and animation cod
 	var direction := Input.get_axis("ui_left", "ui_right")
 	if direction:
 			if dashing:
-				velocity = dir * DASH_Velo
+				velocity = dir * DASH_Velo*multi
 				animated_sprite_2d.animation = "Dash"
 				if is_on_floor():
-					velocity.x = direction*DASH_Velo
+					velocity.x = direction*DASH_Velo*multi
 			else:
 				velocity.x = direction * SPEED
 	else:
@@ -98,3 +98,6 @@ func _on_dash_cooldown_timeout() -> void:
 		
 func Bounce():
 	velocity.y=bounce
+
+func multii():
+	multi +=.5
