@@ -14,7 +14,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_banur"]
 size = Vector2(81.5, 117.5)
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0tnpc"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vtaks"]
 texture = ExtResource("2_u5sy4")
 0:0/0 = 0
 1:0/0 = 0
@@ -198,9 +198,9 @@ texture = ExtResource("2_u5sy4")
 11:3/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_banur"]
-sources/0 = SubResource("TileSetAtlasSource_0tnpc")
+sources/0 = SubResource("TileSetAtlasSource_vtaks")
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lnu2h"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kvpfn"]
 texture = ExtResource("1_yqjtg")
 0:11/0 = 0
 0:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1.665019, -8, 8, -8, 8, 8, -0.14741516, 8, -0.12182999, -2.0711207)
@@ -229,7 +229,7 @@ texture = ExtResource("1_yqjtg")
 [sub_resource type="TileSet" id="TileSet_yqjtg"]
 physics_layer_0/collision_layer = 3
 physics_layer_0/collision_mask = 3
-sources/0 = SubResource("TileSetAtlasSource_lnu2h")
+sources/0 = SubResource("TileSetAtlasSource_kvpfn")
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_yejvx"]
 distance = 14.0
@@ -528,7 +528,7 @@ offset_bottom = -327.0
 text = "Try wall climbing behind the starting cage"
 autowrap_mode = 3
 
-[node name="Label" type="Label" parent="." unique_id=1553283025]
+[node name="Label11" type="Label" parent="text" unique_id=1553283025]
 offset_left = -65.0
 offset_top = -193.0
 offset_right = -15.0
