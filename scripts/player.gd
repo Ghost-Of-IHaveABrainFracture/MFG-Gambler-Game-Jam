@@ -80,7 +80,8 @@ func _physics_process(delta: float) -> void: #this is movement and animation cod
 
 	move_and_slide()
 	
-
+	if Input.is_action_just_pressed("Reset"):
+		get_tree().reload_current_scene()
 	# code below is to flip axis when moving
 	if direction == 1:
 		animated_sprite_2d.flip_h = false
@@ -115,5 +116,6 @@ func multii():
 func _on_speedup_timeout() -> void:
 	times +=.5
 	print("works")
-	
+
+
 	
