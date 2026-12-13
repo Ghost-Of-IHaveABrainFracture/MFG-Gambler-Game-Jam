@@ -247,6 +247,9 @@ sources/0 = SubResource("TileSetAtlasSource_ofchu")
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_lsnkt"]
 distance = 14.0
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hokjj"]
+size = Vector2(65.5, 77)
+
 [node name="Level 4" type="Node2D" unique_id=1562597207]
 
 [node name="background" type="TileMap" parent="." unique_id=1875177977]
@@ -464,3 +467,9 @@ position = Vector2(1328, -356)
 
 [node name="Node2D13" parent="." unique_id=1330739631 instance=ExtResource("5_0fd8o")]
 position = Vector2(1250, -283)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=260261930]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1705060469]
+position = Vector2(1835, -470)
+shape = SubResource("RectangleShape2D_hokjj")

@@ -247,6 +247,9 @@ sources/0 = SubResource("TileSetAtlasSource_ofchu")
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_lsnkt"]
 distance = 14.0
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8l0e1"]
+size = Vector2(65.5, 77)
+
 [node name="Level 3" type="Node2D" unique_id=546546376]
 
 [node name="background" type="TileMap" parent="." unique_id=495923224]
@@ -347,6 +350,12 @@ offset_right = 483.0
 offset_bottom = 237.0
 theme_override_font_sizes/font_size = 35
 text = "↑"
+
+[node name="Area2D" type="Area2D" parent="Label4" unique_id=683222219]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Label4/Area2D" unique_id=85221122]
+position = Vector2(575, -285)
+shape = SubResource("RectangleShape2D_8l0e1")
 
 [node name="Label" type="Label" parent="." unique_id=826459523]
 offset_left = 3.0
