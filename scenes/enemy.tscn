@@ -10,7 +10,7 @@
 size = Vector2(20, 11)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b2mad"]
-size = Vector2(20.000008, 11)
+size = Vector2(20.000008, 9.999999)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3yqyl"]
 atlas = ExtResource("2_iifgy")
@@ -118,7 +118,7 @@ shape = SubResource("RectangleShape2D_banur")
 scale = Vector2(1.3999999, 1.3999999)
 
 [node name="death" type="CollisionShape2D" parent="kill" unique_id=1811544532]
-position = Vector2(1.70299e-07, 3.92857)
+position = Vector2(1.70299e-07, 4.285713)
 scale = Vector2(0.7142855, 0.7142855)
 shape = SubResource("RectangleShape2D_b2mad")
 
@@ -135,6 +135,8 @@ target_position = Vector2(-16, 0)
 [node name="right" type="RayCast2D" parent="." unique_id=1488175845]
 position = Vector2(0, 4)
 target_position = Vector2(16, 0)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2082242750]
 
 [connection signal="body_entered" from="bounce" to="." method="_on_bounce_body_entered"]
 [connection signal="body_entered" from="bounce" to="bounce" method="_on_body_entered"]

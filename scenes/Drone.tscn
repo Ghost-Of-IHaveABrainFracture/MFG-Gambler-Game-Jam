@@ -101,7 +101,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_banur"]
-size = Vector2(17, 9)
+size = Vector2(17, 8.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_b2mad"]
 size = Vector2(22, 9)
@@ -126,7 +126,7 @@ frame_progress = 0.7917877
 [node name="kill" parent="." unique_id=2011111161 instance=ExtResource("2_x33g3")]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="kill" unique_id=1519481771]
-position = Vector2(0, 5)
+position = Vector2(0, 5.25)
 shape = SubResource("RectangleShape2D_banur")
 
 [node name="drone bounce" type="Area2D" parent="." unique_id=1991468551]

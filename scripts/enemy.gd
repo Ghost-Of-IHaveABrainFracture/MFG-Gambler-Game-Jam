@@ -30,11 +30,15 @@ func _process(delta: float) -> void:
 
 
 func _on_bounce_body_entered(body: Node2D) -> void:
+	
 	hp -=1
+	
 	if hp==1:
 		ani.self_modulate= Color(1,.6,.6)
 	elif hp==0:
-		body.multii()
-		queue_free()
+		if body.name == "player":
+			body.multii()
+			queue_free()
+	
 	
 		
