@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cwl1xn1cn7pde" path="res://scenes/Acid.tscn" id="4_bmgug"]
 [ext_resource type="PackedScene" uid="uid://dcstb62al30u0" path="res://scenes/Drone.tscn" id="5_8l0e1"]
 [ext_resource type="PackedScene" uid="uid://d01dfeaay20wy" path="res://scenes/enemy.tscn" id="6_lfnxh"]
+[ext_resource type="Script" uid="uid://cn1q55b57m7ey" path="res://scripts/next3.gd" id="7_lfnxh"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8l0e1"]
 texture = ExtResource("1_gew73")
@@ -343,6 +344,14 @@ position = Vector2(897, -141)
 [node name="Node2D9" parent="." unique_id=853971191 instance=ExtResource("5_8l0e1")]
 position = Vector2(807, -84)
 
+[node name="Area2D" type="Area2D" parent="." unique_id=683222219]
+position = Vector2(451, 185)
+script = ExtResource("7_lfnxh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=85221122]
+position = Vector2(575, -285)
+shape = SubResource("RectangleShape2D_8l0e1")
+
 [node name="Label4" type="Label" parent="." unique_id=612844779]
 offset_left = 451.0
 offset_top = 185.0
@@ -350,12 +359,6 @@ offset_right = 483.0
 offset_bottom = 237.0
 theme_override_font_sizes/font_size = 35
 text = "↑"
-
-[node name="Area2D" type="Area2D" parent="Label4" unique_id=683222219]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Label4/Area2D" unique_id=85221122]
-position = Vector2(575, -285)
-shape = SubResource("RectangleShape2D_8l0e1")
 
 [node name="Label" type="Label" parent="." unique_id=826459523]
 offset_left = 3.0

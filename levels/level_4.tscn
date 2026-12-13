@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cwl1xn1cn7pde" path="res://scenes/Acid.tscn" id="4_hokjj"]
 [ext_resource type="PackedScene" uid="uid://dcstb62al30u0" path="res://scenes/Drone.tscn" id="5_0fd8o"]
 [ext_resource type="PackedScene" uid="uid://d01dfeaay20wy" path="res://scenes/enemy.tscn" id="6_dmnu2"]
+[ext_resource type="Script" uid="uid://b83e1hv342lgx" path="res://scripts/next4.gd" id="7_0fd8o"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sc6c1"]
 texture = ExtResource("1_s4mq8")
@@ -469,6 +470,7 @@ position = Vector2(1328, -356)
 position = Vector2(1250, -283)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=260261930]
+script = ExtResource("7_0fd8o")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1705060469]
 position = Vector2(1835, -470)
