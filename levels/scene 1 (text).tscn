@@ -116,7 +116,7 @@ offset_bottom = 45.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(1, 1, 1, 0)
-text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vel enim ipsum. Duis in tempor velit, id blandit massa. Phasellus urna ante, ultrices eget erat at, tristique tristique felis. Cras efficitur felis lorem, quis consectetur mi varius hendrerit. Sed at est blandit, congue velit quis, semper nulla. Donec sagittis malesuada vestibulum. Maecenas porttitor ut erat quis blandit. Mauris posuere enim non aliquet dapibus. Sed vestibulum mauris sed sem molestie, ut sollicitudin sapien fringilla. Nunc ligula augue, tristique luctus quam ac, mattis tristique erat. Duis placerat dolor et ligula vestibulum sollicitudin. Nunc tortor metus, mollis nec diam eget, rhoncus dictum dui. Phasellus dignissim ut justo sit amet tincidunt. Nunc eleifend aliquet diam, sit amet pellentesque neque tincidunt quis."
+text = "But this slime is not a bad slime. This slime just wants to escape. The slime wants to return to the world outside of the lab. The slime wants to leave the torture that TASSAB is putting it through. As you read the overview, you realise you are about to be hit by a truck since your dumb ahh wasn't looking while crossing the road. And the next thing you know, you are in a cold metal cage. For some strange reason you cannot feel your arms and legs. In fact you have been reincarnated. Reincarnared as the purple slime from the lab. Will you continue to be experimented on or will you escape and gain freedom from TASSAB?"
 autowrap_mode = 2
 
 [node name="Label" type="Label" parent="." unique_id=771925599]
@@ -126,7 +126,7 @@ offset_top = 43.0
 offset_right = 1122.0
 offset_bottom = 110.0
 theme_override_colors/font_color = Color(1, 1, 1, 0)
-text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vel enim ipsum. Duis in tempor velit, id blandit massa. Phasellus urna ante, ultrices eget erat at, tristique tristique felis. Cras efficitur felis lorem, quis consectetur mi varius hendrerit. Sed at est blandit, congue velit quis, semper nulla. Donec sagittis malesuada vestibulum. Maecenas porttitor ut erat quis blandit. Mauris posuere enim non aliquet dapibus. Sed vestibulum mauris sed sem molestie, ut sollicitudin sapien fringilla. Nunc ligula augue, tristique luctus quam ac, mattis tristique erat. Duis placerat dolor et ligula vestibulum sollicitudin. Nunc tortor metus, mollis nec diam eget, rhoncus dictum dui. Phasellus dignissim ut justo sit amet tincidunt. Nunc eleifend aliquet diam, sit amet pellentesque neque tincidunt quis."
+text = "The Albanian Secret Science Association in Bosnia(TASSAB) is a top secret research lab where the Albanian government commits experiments on animals and creatures beyond human understanding. As a part of these experiments, TASSAB discovered a slime and begun to commit experiments on it. The slime was experiemented on over and over again. Over time it took on a deep purple due. After a while it developed a toxic slime that can burn and melt organic materials it touches. The experiments kept going and each one left the slime with unique powers that made it stronger and stronger."
 autowrap_mode = 2
 
 [node name="Button" type="Button" parent="." unique_id=1118448346]
