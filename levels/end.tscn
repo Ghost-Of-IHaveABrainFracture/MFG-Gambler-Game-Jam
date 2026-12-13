@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://drcx48l8vgqwd"]
+
+[ext_resource type="Script" uid="uid://b3vd35a2w65e7" path="res://levels/button.gd" id="1_0bd6o"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wiag1"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xdo5y"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fxp7k"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Animation" id="Animation_xdo5y"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Button:theme_override_colors/font_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fxp7k"]
+resource_name = "text"
+length = 3.0000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.3666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Button:theme_override_colors/font_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1.3333334, 2.4666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xaei0"]
+_data = {
+&"RESET": SubResource("Animation_xdo5y"),
+&"text": SubResource("Animation_fxp7k")
+}
+
+[node name="ColorRect" type="ColorRect" unique_id=1846317993]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=997291165]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -552.0
+offset_top = -138.5
+offset_right = 552.0
+offset_bottom = -11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 0)
+text = "You open the final door and are met with a blinding stream of light. The sun never seemed this beautiful in your memories. As you hop around the leaves whip around your body and the wind finally allows you to feel free. You escaped from the evil clutches of TASSAB and can live the life you always wanted. But then you realise. You can never escape from TASSAB. They made sure of it. Wherever you go, only destruction follows. Your body doesn't allow you to interact with the living world and there is nothing you can do about it."
+autowrap_mode = 2
+
+[node name="Button" type="Button" parent="." unique_id=1290747678]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.497
+anchor_top = 0.88400006
+anchor_right = 0.497
+anchor_bottom = 0.88400006
+offset_left = -572.544
+offset_top = -152.83203
+offset_right = 579.456
+offset_bottom = 76.16797
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 0)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_wiag1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xdo5y")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fxp7k")
+text = "Press here to return to main menu"
+script = ExtResource("1_0bd6o")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1979991058]
+libraries/ = SubResource("AnimationLibrary_xaei0")
+autoplay = &"text"
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
