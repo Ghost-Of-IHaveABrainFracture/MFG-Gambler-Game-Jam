@@ -5,6 +5,7 @@ const SPEED = 125.0
 const JUMP_VELOCITY = -300.0
 const DASH_Velo = 350
 const pushoff = 500
+const bounce =-350
 
 var dashing = false
 var CDash= true
@@ -94,3 +95,6 @@ func _on_dash_cooldown_timeout() -> void:
 		print("true")
 	else:
 		print("false")
+		
+func Bounce():
+	velocity.y=bounce
