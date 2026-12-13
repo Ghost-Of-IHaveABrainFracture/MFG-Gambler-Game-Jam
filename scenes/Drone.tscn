@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://dcstb62al30u0"]
+
+[ext_resource type="Texture2D" uid="uid://no53u68p1ilo" path="res://sprites/jetpack-Sheet.png" id="1_ow65y"]
+[ext_resource type="Script" uid="uid://da6gvfrdcfhq0" path="res://scripts/drone_main.gd" id="1_rledj"]
+[ext_resource type="PackedScene" uid="uid://c8ig3gse3b0p6" path="res://scenes/kill.tscn" id="2_x33g3"]
+[ext_resource type="Script" uid="uid://ca6d1ng3l76bs" path="res://scripts/drone_bounce.gd" id="3_x33g3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7nyvm"]
+size = Vector2(20, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rledj"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3fqrr"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p2k0n"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dnwt7"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d6nmj"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p8mam"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s24su"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7q7uq"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cd5u3"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(128, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xbkg2"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(144, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2fhnv"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(160, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i25ua"]
+atlas = ExtResource("1_ow65y")
+region = Rect2(176, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_banur"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rledj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3fqrr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p2k0n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dnwt7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d6nmj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p8mam")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s24su")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7q7uq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cd5u3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xbkg2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2fhnv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i25ua")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 9.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_banur"]
+size = Vector2(17, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b2mad"]
+size = Vector2(22, 9)
+
+[node name="Node2D" type="Node2D" unique_id=616350860]
+script = ExtResource("1_rledj")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1612609613]
+collision_layer = 3
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1222905157]
+shape = SubResource("RectangleShape2D_7nyvm")
+debug_color = Color(0.96465665, 0, 0.49433035, 0.41960785)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=642222214]
+sprite_frames = SubResource("SpriteFrames_banur")
+animation = &"Idle"
+autoplay = "Idle"
+frame_progress = 0.7917877
+
+[node name="kill" parent="." unique_id=2011111161 instance=ExtResource("2_x33g3")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="kill" unique_id=1519481771]
+position = Vector2(0, 5)
+shape = SubResource("RectangleShape2D_banur")
+
+[node name="drone bounce" type="Area2D" parent="." unique_id=1991468551]
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("3_x33g3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="drone bounce" unique_id=1615115387]
+position = Vector2(0, -5.5)
+shape = SubResource("RectangleShape2D_b2mad")
+debug_color = Color(0.6281388, 0.34838104, 1, 0.41960785)
+
+[node name="falling" type="Timer" parent="." unique_id=1954251576]
+
+[connection signal="body_entered" from="drone bounce" to="." method="_on_drone_bounce_body_entered"]
+[connection signal="body_entered" from="drone bounce" to="drone bounce" method="_on_body_entered"]
+[connection signal="timeout" from="falling" to="." method="_on_falling_timeout"]
