@@ -294,7 +294,7 @@ position = Vector2(39, -164)
 position = Vector2(419, -231)
 
 [node name="enemy" parent="." unique_id=539077089 instance=ExtResource("6_dmnu2")]
-position = Vector2(520, -160)
+position = Vector2(535, -155)
 
 [node name="Node2D4" parent="." unique_id=554048710 instance=ExtResource("5_0fd8o")]
 position = Vector2(553, -269)
@@ -307,6 +307,13 @@ position = Vector2(64, 309)
 
 [node name="Sprite2D3" parent="." unique_id=638060329 instance=ExtResource("4_hokjj")]
 position = Vector2(36, 307)
+
+[node name="Label" type="Label" parent="." unique_id=1456684680]
+offset_left = -82.0
+offset_top = -40.0
+offset_right = 151.0
+offset_bottom = -17.0
+text = "You are on your own this time"
 
 [node name="Sprite2D4" parent="." unique_id=306161690 instance=ExtResource("4_hokjj")]
 position = Vector2(87, 309)
@@ -372,10 +379,10 @@ position = Vector2(-123, 309)
 position = Vector2(-133, 309)
 
 [node name="enemy2" parent="." unique_id=1259390890 instance=ExtResource("6_dmnu2")]
-position = Vector2(172, 254)
+position = Vector2(139, 293)
 
 [node name="enemy3" parent="." unique_id=309587508 instance=ExtResource("6_dmnu2")]
-position = Vector2(312, 264)
+position = Vector2(348, 295)
 
 [node name="enemy4" parent="." unique_id=1307539491 instance=ExtResource("6_dmnu2")]
 position = Vector2(779, -352)
