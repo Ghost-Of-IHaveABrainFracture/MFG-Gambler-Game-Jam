@@ -12,4 +12,6 @@ this is tarans first time doing art
 
 bleh
 
+the screen recordings exist are in a folder here they show the progress on the game at different times
+
 ill update this properly later
