@@ -1,0 +1,20 @@
+[33m967a07c[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{0}: commit: might have erased alot of work :c
+[33m5569a22[m HEAD@{1}: pull --tags origin main: Fast-forward
+[33m5ec5449[m HEAD@{2}: reset: moving to HEAD~1
+[33m5569a22[m HEAD@{3}: pull --tags origin main: Fast-forward
+[33m5ec5449[m HEAD@{4}: commit: added enemys and kill zone
+[33m2a0ed43[m HEAD@{5}: pull --tags origin main: Fast-forward
+[33ma469ace[m HEAD@{6}: pull --tags origin main: Fast-forward
+[33mc0cbc11[m HEAD@{7}: commit: fixed animations, added double jump, created titeset for new tiles, started enemy movement and animations
+[33me980991[m HEAD@{8}: pull --tags origin main: Fast-forward
+[33m235cc4d[m HEAD@{9}: pull --tags origin main: Merge made by the 'ort' strategy.
+[33mabf578d[m HEAD@{10}: commit: kill me (nothing new added)
+[33m420c2fd[m HEAD@{11}: commit: diagonal dashes n all
+[33mfe6719e[m HEAD@{12}: pull --tags origin main: Merge made by the 'ort' strategy.
+[33m572e3d3[m HEAD@{13}: commit: double jump an dsome changes to dash
+[33m99ee921[m HEAD@{14}: commit: fixed dash + dash animation
+[33m3da4e15[m HEAD@{15}: commit: deleted non-used sprites
+[33m4758946[m HEAD@{16}: pull --tags origin main: Merge made by the 'ort' strategy.
+[33me9dfd83[m HEAD@{17}: commit: added dashing (it finally works)
+[33m0937ef4[m HEAD@{18}: pull --tags origin main: Fast-forward
+[33m308e4c6[m HEAD@{19}: commit (initial): first commit

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dp3gqvk42k4r6"]
+
+[ext_resource type="Texture2D" uid="uid://825nywvg5f82" path="res://sprites/Tileset.png" id="1_vktvh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_banur"]
+size = Vector2(35, 16)
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" unique_id=839756550]
+light_mask = 3
+visibility_layer = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=46912010]
+texture = ExtResource("1_vktvh")
+region_enabled = true
+region_rect = Rect2(6.547262, 176, 35.29554, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=182064153]
+light_mask = 3
+visibility_layer = 3
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_banur")
+one_way_collision = true

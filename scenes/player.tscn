@@ -256,6 +256,8 @@ autoplay = "Idle"
 frame_progress = 0.42267913
 
 [node name="blob" type="CollisionShape2D" parent="." unique_id=242639523]
+light_mask = 2
+visibility_layer = 2
 position = Vector2(0, 2.875)
 shape = SubResource("RectangleShape2D_qhqgy")
 
